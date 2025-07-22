@@ -1,10 +1,10 @@
-// src/app/layout.tsx
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import "./globals.css";
 import Navbar from "@/components/Navbar";
+import { ReactNode } from "react";
 
+// Load Google Fonts
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
@@ -28,13 +28,15 @@ export const metadata: Metadata = {
   },
 };
 
-
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
-      <body className="bg-white text-black dark:bg-black dark:text-white antialiased">
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body className="relative bg-white text-black dark:bg-black dark:text-white antialiased">
+        {/* Navbar always on top */}
         <Navbar />
-        <div className="pt-20">{children}</div>
+
+        {/* Page content above background */}
+        <div className="relative z-10 pt-20">{children}</div>
       </body>
     </html>
   );

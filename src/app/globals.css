@@ -24,3 +24,49 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   line-height: 1.6;
 }
+
+/* Gradient underline under h2 headings */
+h2 {
+  position: relative;
+  display: inline-block;
+}
+
+h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(to right, #6366f1, #8b5cf6); /* indigo-purple gradient */
+  border-radius: 2px;
+}
+
+/* Smooth hover scale + color on icons */
+.icon-hover {
+  transition: all 0.3s ease-in-out;
+}
+
+.icon-hover:hover {
+  transform: scale(1.1);
+  color: #6366f1; /* Tailwind's indigo-500 */
+}
+
+/* Optional: Ensure dark mode text stays readable */
+.dark .text-gray-700 {
+  color: #d1d5db; /* Tailwind gray-300 */
+}
+.dark .text-gray-600 {
+  color: #9ca3af; /* Tailwind gray-400 */
+}
+
+
+/* Smooth transitions */
+* {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Optional card shadow tweaks */
+.dark .shadow {
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.05);
+}
