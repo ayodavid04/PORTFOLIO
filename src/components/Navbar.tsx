@@ -10,7 +10,7 @@ const Navbar = () => {
     <header className="fixed top-0 w-full bg-white dark:bg-black shadow z-50">
       <nav className="flex items-center justify-between p-4 max-w-6xl mx-auto">
         <Link href="/" className="text-xl font-bold text-gray-900 dark:text-white">
-          DevByDavid
+          OduTech
         </Link>
 
         <button className="md:hidden text-lg" onClick={() => setIsOpen(!isOpen)}>
