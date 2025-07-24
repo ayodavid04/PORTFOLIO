@@ -13,10 +13,10 @@ export const metadata: Metadata = {
   description: "Portfolio showcasing backend, automation, and SaaS development",
   metadataBase: new URL("https://yourdomain.com"),
   openGraph: {
-    title: "David Oduola | Software Engineer",
+    title: "David O | Software Engineer",
     description: "Check out my portfolio and past work.",
     url: "https://yourdomain.com",
-    siteName: "David Oduola",
+    siteName: "David O Services",
     images: [
       {
         url: "/preview.png",
